@@ -195,7 +195,7 @@ HubSpot বা Salesforce (লিড দুই দিকেই সিঙ্ক �
 ## ডাউনলোড
 
 **Windows** (`.exe`, `.msi`), **macOS** (`.dmg`) ও **Linux** (`.deb`, `.rpm`, `.AppImage`)-এর ইনস্টলার
-[Releases পাতায়](https://github.com/Mostafijemon24/Nexora-AI/releases) প্রকাশিত হয়। ওয়েব অ্যাপ:
+[Releases পাতায়](https://github.com/Mostafijemon24/Nexora-AI-Linkedin-Automation/releases) প্রকাশিত হয়। ওয়েব অ্যাপ:
 **https://linkdin.avonixai.com**।
 
 সার্ভার যুক্ত না করা পর্যন্ত ইনস্টলার ও ওয়েব অ্যাপ **সার্ভার ছাড়া চলে**। ঢুকতে `NXR-VALID-0001` key

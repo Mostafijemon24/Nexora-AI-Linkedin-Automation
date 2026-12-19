@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mostafijemon24/Nexora-AI/actions/workflows/ci.yml"><img src="https://github.com/Mostafijemon24/Nexora-AI/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/Mostafijemon24/Nexora-AI-Linkedin-Automation/actions/workflows/ci.yml"><img src="https://github.com/Mostafijemon24/Nexora-AI-Linkedin-Automation/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 </p>
 
 # Nexora AI
@@ -229,7 +229,7 @@ license and an **Enterprise** plan (25 devices, everything included).
 
 Installers for **Windows** (`.exe`, `.msi`), **macOS** (`.dmg`, Apple Silicon and Intel) and
 **Linux** (`.deb`, `.rpm`, `.AppImage`) are published on the
-[Releases page](https://github.com/Mostafijemon24/Nexora-AI/releases). The web app is at
+[Releases page](https://github.com/Mostafijemon24/Nexora-AI-Linkedin-Automation/releases). The web app is at
 **https://linkdin.avonixai.com**.
 
 Until a server is connected, the installers and the web app **run without one**. Use the key
@@ -310,3 +310,20 @@ app on Windows, macOS, Linux and Android.
 
 © 2026 Mostafijemon24. All rights reserved. This source code is published for reference; it may
 not be copied, modified or redistributed without written permission.
+
+---
+
+<div align="center">
+
+### Author
+
+**Md Mostafijur Rahman (Mostafij Emon)**<br>
+Lead Website Designer &amp; full-stack developer · Dhaka, Bangladesh
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mostafijemon.com-0D152C?style=flat-square)](https://mostafijemon.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Mostafijemon24-181717?style=flat-square&logo=github)](https://github.com/Mostafijemon24)
+[![Email](https://img.shields.io/badge/Email-hello%40mostafijemon.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@mostafijemon.com)
+
+If this project is useful to you, please give it a ⭐. It helps other people find it.
+
+</div>
